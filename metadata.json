@@ -1,0 +1,6 @@
+{
+  "name": "EVADO — Europe-Africa Freight & Express Logistics",
+  "description": "Cross-border air and sea freight forwarding, express parcel relay, and European e-commerce concierge connecting Europe and Africa.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
